@@ -1,9 +1,0 @@
-server.port=8080
-
-# Ajusta URL, usuario y contraseña a tu base de datos MariaDB
-spring.datasource.url=jdbc:mariadb://localhost:3306/nominas
-spring.datasource.username=root
-spring.datasource.password=
-spring.datasource.driver-class-name=org.mariadb.jdbc.Driver
-
-spring.jackson.serialization.indent-output=true
