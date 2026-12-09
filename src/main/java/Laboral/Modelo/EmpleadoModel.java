@@ -1,9 +1,5 @@
 package Laboral.Modelo;
 
-
-/**
- * Representa a un empleado de la empresa.
- */
 public class EmpleadoModel {
 
     private String nombre;
@@ -12,25 +8,15 @@ public class EmpleadoModel {
     private int categoria;
     private int anyos;
 
-    /**
-     * Constructor completo.
-     *
-     * @param nombre nombre del empleado
-     * @param dni DNI del empleado
-     * @param sexo sexo del empleado
-     * @param categoria categoría del empleado
-     * @param anyos años trabajados
-     */
+    public EmpleadoModel() {
+    }
+
     public EmpleadoModel(String nombre, String dni, char sexo, int categoria, int anyos) {
         this.nombre = nombre;
         this.dni = dni;
         this.sexo = sexo;
         this.categoria = categoria;
         this.anyos = anyos;
-    }
-
-    public EmpleadoModel() {
-
     }
 
     public String getNombre() {

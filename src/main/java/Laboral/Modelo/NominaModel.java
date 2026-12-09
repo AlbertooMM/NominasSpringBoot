@@ -1,20 +1,12 @@
 package Laboral.Modelo;
 
-/**
- * Representa la nómina de un empleado.
- */
 public class NominaModel {
 
     private String dni;
     private int sueldo;
 
-
-    /**
-     * Constructor de la nómina.
-     *
-     * @param dni DNI del empleado
-     * @param sueldo sueldo calculado
-     */
+    public NominaModel() {
+    }
 
     public NominaModel(String dni, int sueldo) {
         this.dni = dni;
